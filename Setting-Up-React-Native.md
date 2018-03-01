@@ -1,4 +1,5 @@
 # How to not be confused by React Native
+Courtesy of Alex Gilbert
 
 ## Initial Configuration
 Follow instructions [here](https://facebook.github.io/react-native/docs/getting-started.html) to get a development environment set up 
