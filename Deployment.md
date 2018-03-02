@@ -6,7 +6,7 @@ Our current resource provider is Digital Ocean, which has droplets that we can s
 
 Each service uses HTTPS for security reasons, so remember this when attempting to access a service. We don't allow port 80, so HTTP will not work.
 
-[Staging Application](https://staging.halp.derekwang.net/)
+[Staging API](https://staging.halp.derekwang.net/)
 
 ## Proposed Version
 We should have a droplet that contains the main gateway which would then point to a different droplet that has scalable storage capability. We most likely don't want all of this in one place. Currently, we are unsure of whether or not Redis will need to move since sessions are kind of a small thing but the database will need to be on its own server.
