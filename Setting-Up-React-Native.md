@@ -2,9 +2,18 @@
 Courtesy of Alex Gilbert
 
 ## Initial Configuration
-Follow instructions [here](https://facebook.github.io/react-native/docs/getting-started.html) to get a development environment set up 
-   - Choose "Native Code" option - requires Android Studio and associated SDKs
 
+### Dependancies
+- Node JS (just get the most recent one)
+- Java 8 JDK/SDK
+- Android Studio
+  - Android SDK
+  - Android 6.0 (Marshmallow) API
+  - Android SDK Platform
+  - Android Virtual Device (Emulator)
+
+Follow instructions [here](https://facebook.github.io/react-native/docs/getting-started.html) if the short version below doesn't help
+ 
 ## Set up Project
 Navigate to the client directory in our project repo 
 
