@@ -26,16 +26,12 @@ Tests server to see if gateway is up and running.
 
 
     URL: 
+
     /
+
     Method:
 
-    <The request type>
-
-    GET | POST | DELETE | PUT
-
-    URL Params
-
-    <If URL params exist, specify them in accordance with name mentioned in URL section. Separate into optional and required. Document data constraints.>
+    GET | POST | DELETE | PUT | etc.
 
     Required:
 
@@ -57,18 +53,15 @@ Tests server to see if gateway is up and running.
 
     Error Response:
 
-    <Most endpoints will have many ways they can fail. From unauthorized access, to wrongful parameters etc. All of those should be liste d here. It might seem repetitive, but it helps prevent assumptions from being made where they should be.>
-        Code: 401 UNAUTHORIZED
-        Content: { error : "Log in" }
-
-    OR
-        Code: 422 UNPROCESSABLE ENTRY
-        Content: { error : "Email Invalid" }
+    None.
 
     Sample Call:
 
-    <Just a sample call to your endpoint in a runnable format ($.ajax call or a curl request) - this makes life easier and more predictable.>
+    <
+    $.getJSON('https://staging.halp.derekwang.net/')
+     .then(({ }) => this.setState({ }));
+    >
 
     Notes:
 
-    <This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here.>
+    None.
