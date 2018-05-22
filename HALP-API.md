@@ -2,7 +2,7 @@
 - Base URL for API: [staging.halp.derekwang.net](staging.halp.derekwang.net)
 
 ### Status Codes:
-- 200: OK - The request has succeeded. The client can read the result of the request in the body and the headers of the response.
+* 200: OK - The request has succeeded. The client can read the result of the request in the body and the headers of the response.
 - 
 
 # Title
