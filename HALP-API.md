@@ -19,14 +19,14 @@
 * 500: Internal Server Error - Maybe D.O. went down or droplet not run. 
 
 
-## Title
+## Test Server Root  
 
-<Additional information about your API call. Try to use verbs that match both request type (fetching vs modifying) and plurality (one vs multiple).>
+Tests server to see if gateway is up and running.
 
-    URL
 
-    <The URL Structure (path only, no root url)>
 
+    URL: 
+    /
     Method:
 
     <The request type>
