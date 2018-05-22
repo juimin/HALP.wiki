@@ -47,20 +47,17 @@ Tests server to see if gateway is up and running.
 
     Success Response:
 
-    <What should the status code be on success and is there any returned data? This is useful when people need to to know what their callbacks should expect!>
         Code: 200
-        Content: { id : 12 }
+        Content: Welcome to the gateway! There is no resource here right now!
 
     Error Response:
 
-    None.
+        None.
 
     Sample Call:
 
-    <
-    $.getJSON('https://staging.halp.derekwang.net/')
-     .then(({ }) => this.setState({ }));
-    >
+    `$.getJSON('https://staging.halp.derekwang.net/')
+     .then(({ }) => this.setState({ }));`
 
     Notes:
 
