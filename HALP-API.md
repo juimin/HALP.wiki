@@ -1,5 +1,5 @@
 ## Overview details:
-- Base URL for API: [staging.halp.derekwang.net](staging.halp.derekwang.net)
+- Base URL for API: staging.halp.derekwang.net
 
 ### Status Codes:
 * 200: OK - The request has succeeded. The client can read the result of the request in the body and the headers of the response.
@@ -19,7 +19,7 @@
 * 500: Internal Server Error - Maybe D.O. went down or droplet not run. 
 
 
-# Title
+## Title
 
 <Additional information about your API call. Try to use verbs that match both request type (fetching vs modifying) and plurality (one vs multiple).>
 
