@@ -62,3 +62,47 @@ Tests server to see if gateway is up and running.
     Notes:
 
         None.
+
+## Test Server Root  
+
+Tests server to see if gateway is up and running.
+
+
+
+    URL: 
+
+        /
+
+    Method:
+
+    GET | POST | DELETE | PUT | etc.
+
+    Required:
+
+        None.
+
+    Optional:
+
+        None.
+
+    Data Params
+
+        None.
+
+    Success Response:
+
+        Code: 200
+        Content: Welcome to the gateway! There is no resource here right now!
+
+    Error Response:
+
+        None.
+
+    Sample Call:
+
+        `$.getJSON('https://staging.halp.derekwang.net/')
+          .then(({ }) => this.setState({ }));`
+
+    Notes:
+
+        None.
