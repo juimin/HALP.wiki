@@ -27,7 +27,7 @@ Tests server to see if gateway is up and running.
 
     URL: 
 
-    /
+        /
 
     Method:
 
@@ -35,15 +35,15 @@ Tests server to see if gateway is up and running.
 
     Required:
 
-    id=[integer]
+        None.
 
     Optional:
 
-    photo_id=[alphanumeric]
+        None.
 
     Data Params
 
-    <If making a post request, what should the body payload look like? URL Params rules apply here too.>
+        None.
 
     Success Response:
 
@@ -56,9 +56,9 @@ Tests server to see if gateway is up and running.
 
     Sample Call:
 
-    `$.getJSON('https://staging.halp.derekwang.net/')
-     .then(({ }) => this.setState({ }));`
+        `$.getJSON('https://staging.halp.derekwang.net/')
+          .then(({ }) => this.setState({ }));`
 
     Notes:
 
-    None.
+        None.
