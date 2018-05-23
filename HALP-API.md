@@ -221,7 +221,7 @@ End session for a specific user
 Favorite something
 
     URL: 
-        /favorites/update
+        /favorites
 
     Method:
         PATCH
@@ -239,7 +239,7 @@ Favorite something
         Code: 200 - StatusAccepted
 
     Sample Call:
-        fetch('https://staging.halp.derekwang.net/favorites/update', {
+        fetch('https://staging.halp.derekwang.net/favorites', {
             method: 'PATCH',
             headers: {
                 'Accept': 'application/json',
@@ -251,15 +251,15 @@ Favorite something
             })
         })
    
-    Notes:
-       Not 100% about the URL since there is no favorites/update in main.go
+   Notes:
+    **Make sure to update the boards subscriber count whenever you favorite something!!!**
 
 ## Update Bookmarks   
 
 Bookmark something 
 
     URL: 
-        /bookmarks/update
+        /bookmarks
 
     Method:
         PATCH
@@ -277,7 +277,7 @@ Bookmark something
         Code: 200 - StatusAccepted
 
     Sample Call:
-        fetch('https://staging.halp.derekwang.net/booksmarks/update', {
+        fetch('https://staging.halp.derekwang.net/booksmarks', {
             method: 'PATCH',
             headers: {
                 'Accept': 'application/json',
@@ -290,7 +290,7 @@ Bookmark something
         })
 
     Notes:
-       Not 100% about the URL since there is no favorites/update in main.go
+       Not 100% about the URL since there is no favorites in main.go
 
 
 ## New Post   
@@ -333,6 +333,9 @@ Create a New Post
 	        "board_id": "<bson ID for a board>"
             })
         })
+
+Notes:
+    **Make sure to update the boards count whenever you create a new post!!!**
 
 ## Update Post   
 
