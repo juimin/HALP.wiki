@@ -357,3 +357,118 @@ Update an existing post
 	        "total_votes": 1
             })
         })
+
+## Get Post
+
+Get posts based on given post id 
+
+    URL: 
+        /posts/get?id=<postbsonid>
+
+    Method:
+        GET 
+
+    URL Params:
+        None.
+
+    Data Params
+        None.
+
+    Success Response:
+        Code: 200 - StatusAccepted
+
+    Sample Call:
+        fetch('https://staging.halp.derekwang.net/posts/get?id=<postbsonid>', {
+            method: 'GET',
+            headers: {
+                'Accept': 'application/json',
+                'Content-Type': 'application/json',
+            }
+        })
+
+## Get all boards    
+
+Get all boards that exist in the application 
+
+    URL: 
+        /boards
+
+    Method:
+        GET
+
+    URL Params:
+        None.
+
+    Data Params
+        None.
+
+    Success Response:
+        Code: 200 - StatusAccepted
+
+    Sample Call:
+        fetch('https://staging.halp.derekwang.net/boards', {
+            method: 'GET',
+            headers: {
+                'Accept': 'application/json',
+                'Content-Type': 'application/json',
+            }
+        })
+
+## Get single board   
+
+Get a single board based on a given id
+
+    URL: 
+        /boards/single?id=<boardbsonid>
+
+    Method:
+        GET 
+
+    URL Params:
+        id=[boardbsonid]
+
+    Data Params
+        None.
+
+    Success Response:
+        Code: 200 - StatusAccepted
+
+    Sample Call:
+        fetch('https://staging.halp.derekwang.net/boards/single?id=<boardbsonid>', {
+            method: 'GET',
+            headers: {
+                'Accept': 'application/json',
+                'Content-Type': 'application/json',
+            }
+        })
+
+## Update post count 
+
+Update post count for a given board
+
+    URL: 
+        /boards/updatepost?id=<boardbsonid>
+
+    Method:
+        PATCH 
+
+    URL Params:
+        id=[boardbsonid]
+
+    Data Params
+        {"temp": true}
+
+    Success Response:
+        Code: 202 - StatusAccepted
+
+    Sample Call:
+        fetch('https://staging.halp.derekwang.net/posts/get?id=<postbsonid>', {
+            method: 'PATCH',
+            headers: {
+                'Accept': 'application/json',
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+                {"temp": true}
+            })
+        })
