@@ -152,10 +152,10 @@ Generate session from existing user credentials
         None.
 
     Data Params
-        `{
-	    "email": "session@potato.com",
-	    "password": "potatopass"
-    	}`
+        {
+            "email": "session@potato.com",
+            "password": "potatopass"
+        }
 
     Success Response:
         Code: 200 - StatusAccepted
