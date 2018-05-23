@@ -26,32 +26,25 @@ Tests server to see if gateway is up and running.
 
 
     URL: 
-
         /
 
     Method:
-
     GET | POST | DELETE | PUT | etc.
 
     Required:
-
         None.
 
     Optional:
-
         None.
 
     Data Params
-
         None.
 
     Success Response:
-
         Code: 200
         Content: Welcome to the gateway! There is no resource here right now!
 
     Sample Call:
-
         fetch('https://staging.halp.derekwang.net', {
             method: 'GET',
             headers: {
@@ -66,19 +59,15 @@ Tests server to see if gateway is up and running.
 Creates a new user within the HALP application.
 
     URL: 
-
         /users
 
     Method:
-
         POST
 
     URL Params:
-
         None.
 
     Data Params
-
         {
 			"email":"goodpotato@potato.com",
 			"password": "potatopass",
@@ -90,11 +79,9 @@ Creates a new user within the HALP application.
         }
 
     Success Response:
-
         Code: 201 - StatusCreated
 
     Sample Call:
-
         fetch('https://staging.halp.derekwang.net/users', {
             method: 'POST',
             headers: {
@@ -117,32 +104,26 @@ Creates a new user within the HALP application.
 Creates a new user within the HALP application.
 
     URL: 
-
         /users/me
 
     Method:
-
         GET | PATCH
 
     URL Params:
         None. GET request will use the current session to get the correct user information for the get request.
 
     Data Params
-        For PATCH:
-
-            {
-				"firstName": "newFirstName",
-				"lastName": "newLastName",
-				"occupation": "spud",
-				"email": "test@potato.com"
-    	    }
+       {
+           "firstName": "newFirstName",
+	   "lastName": "newLastName",
+	   "occupation": "spud",
+	   "email": "test@potato.com"
+       }
 
     Success Response:
-
         Code: 200 - StatusAccepted
 
     Sample Call:
-
         fetch('https://staging.halp.derekwang.net/users/me', {
             method: 'PATCH',
             headers: {
@@ -162,30 +143,24 @@ Creates a new user within the HALP application.
 Generate session from existing user credentials
 
     URL: 
-
         /sessions
 
     Method:
-
         POST
 
     URL Params:
         None.
 
     Data Params
-        For PATCH:
-
-            {
-				"email": "session@potato.com",
-				"password": "potatopass"
-    	    }
+        {
+	    "email": "session@potato.com",
+	    "password": "potatopass"
+    	}
 
     Success Response:
-
         Code: 200 - StatusAccepted
 
     Sample Call:
-
         fetch('https://mywebsite.com/endpoint/sessions', {
             method: 'POST',
             headers: {
@@ -203,11 +178,9 @@ Generate session from existing user credentials
 End session for a specific user
 
     URL: 
-
         /sessions/mine
 
     Method:
-
         DELETE
 
     URL Params:
@@ -217,11 +190,9 @@ End session for a specific user
         None.
 
     Success Response:
-
         Code: 200 - StatusAccepted
 
     Sample Call:
-
         fetch('https://staging.halp.derekwang.net/sessions/me', {
             method: 'DELETE',
             headers: {
