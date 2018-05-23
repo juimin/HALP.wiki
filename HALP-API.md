@@ -193,7 +193,7 @@ End session for a specific user
         Code: 200 - StatusAccepted
 
     Sample Call:
-        fetch('https://staging.halp.derekwang.net/sessions/me', {
+        fetch('https://staging.halp.derekwang.net/sessions/mine', {
             method: 'DELETE',
             headers: {
                 'Accept': 'application/json',
@@ -224,7 +224,7 @@ Favorite something
         Code: 200 - StatusAccepted
 
     Sample Call:
-        fetch('https://staging.halp.derekwang.net/sessions/me', {
+        fetch('https://staging.halp.derekwang.net/favorites/update', {
             method: 'PATCH',
             headers: {
                 'Accept': 'application/json',
@@ -244,7 +244,7 @@ Favorite something
 Bookmark something 
 
     URL: 
-        /bookmark/update
+        /bookmarks/update
 
     Method:
         PATCH
@@ -262,7 +262,7 @@ Bookmark something
         Code: 200 - StatusAccepted
 
     Sample Call:
-        fetch('https://staging.halp.derekwang.net/sessions/me', {
+        fetch('https://staging.halp.derekwang.net/booksmarks/update', {
             method: 'PATCH',
             headers: {
                 'Accept': 'application/json',
