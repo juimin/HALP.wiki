@@ -90,7 +90,7 @@ Creates a new user within the HALP application.
 
     Sample Call:
 
-        fetch('https://mywebsite.com/endpoint/', {
+        fetch('https://staging.halp.derekwang.net/users', {
             method: 'POST',
             headers: {
                 'Accept': 'application/json',
@@ -103,6 +103,120 @@ Creates a new user within the HALP application.
 			    "userName": "potat",
 			    "firstName":"firstPotato",
 			    "lastName": "lastPotato",
-			    "occupation": "vegetable",
+			    "occupation": "vegetable"
             })
         })
+
+## Current User Info or Change Info for Existing User   
+
+Creates a new user within the HALP application.
+
+    URL: 
+
+        /users/me
+
+    Method:
+
+        GET | PATCH
+
+    URL Params:
+        None. GET request will use the current session to get the correct user information for the get request.
+
+    Data Params
+        For PATCH:
+
+            {
+				"firstName": "newFirstName",
+				"lastName": "newLastName",
+				"occupation": "spud",
+				"email": "test@potato.com"
+    	    }
+
+    Success Response:
+
+        Code: 200 - StatusAccepted
+
+    Sample Call:
+
+        fetch('https://staging.halp.derekwang.net/users/me', {
+            method: 'PATCH',
+            headers: {
+                'Accept': 'application/json',
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+                "firstName": "newFirstName",
+				"lastName": "newLastName",
+				"occupation": "spud",
+				"email": "test@potato.com"
+            })
+        })
+
+## Generate session from existing user credentials  
+
+Generate session from existing user credentials
+
+    URL: 
+
+        /sessions
+
+    Method:
+
+        POST
+
+    URL Params:
+        None.
+
+    Data Params
+        For PATCH:
+
+            {
+				"email": "session@potato.com",
+				"password": "potatopass"
+    	    }
+
+    Success Response:
+
+        Code: 200 - StatusAccepted
+
+    Sample Call:
+
+        fetch('https://mywebsite.com/endpoint/sessions', {
+            method: 'POST',
+            headers: {
+                'Accept': 'application/json',
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+                "email": "session@potato.com",
+				"password": "potatopass"
+            })
+        })
+
+## End user session  
+
+End session for a specific user
+
+    URL: 
+
+        /sessions/mine
+
+    Method:
+
+        DELETE
+
+    URL Params:
+        None.
+
+    Data Params
+        None.
+
+    Success Response:
+
+        Code: 200 - StatusAccepted
+
+    Sample Call:
+
+        fetch('https://staging.halp.derekwang.net/sessions/mine')
+          .then( results => { return results.json(); })
+
