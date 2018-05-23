@@ -113,6 +113,7 @@ Creates a new user within the HALP application.
         None. GET request will use the current session to get the correct user information for the get request.
 
     Data Params
+       PATCH:
        {
            "firstName": "newFirstName",
 	   "lastName": "newLastName",
@@ -121,9 +122,23 @@ Creates a new user within the HALP application.
        }
 
     Success Response:
-        Code: 200 - StatusAccepted
+        GET:
+            Code: 202 - StatusAccepted
+        PATCH:
+            Code: 202 - StatusAccepted
 
     Sample Call:
+        GET:
+        fetch('https://staging.halp.derekwang.net/users/me', {
+            method: 'PATCH',
+            headers: {
+                'Accept': 'application/json',
+                'Content-Type': 'application/json',
+            }
+        })
+
+
+        PATCH:
         fetch('https://staging.halp.derekwang.net/users/me', {
             method: 'PATCH',
             headers: {
@@ -530,7 +545,7 @@ Create a new board within the HALP application
 
     Sample Call:
         fetch('https://staging.halp.derekwang.net/boards/createboard', {
-            method: 'PATCH',
+            method: 'POST',
             headers: {
                 'Accept': 'application/json',
                 'Content-Type': 'application/json',
