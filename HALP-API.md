@@ -283,7 +283,7 @@ Bookmark something
 Create a New Post 
 
     URL: 
-        /bookmark/update
+        /posts/new
 
     Method:
         POST 
@@ -304,7 +304,7 @@ Create a New Post
         Code: 200 - StatusAccepted
 
     Sample Call:
-        fetch('https://staging.halp.derekwang.net/sessions/me', {
+        fetch('https://staging.halp.derekwang.net/posts/new', {
             method: 'POST',
             headers: {
                 'Accept': 'application/json',
@@ -316,5 +316,44 @@ Create a New Post
 	        "caption": "potat",
 	        "author_id": "507f1f77bcf86cd799439011",
 	        "board_id": "<bson ID for a board>"
+            })
+        })
+
+## Update Post   
+
+Update an existing post 
+
+    URL: 
+        /posts/update?id=<postbsonid>
+
+    Method:
+        PATCH 
+
+    URL Params:
+        None.
+
+    Data Params
+        {
+            "title": "potatopass",
+	    "image_url": "http://google.com",
+	    "caption": "",
+	    "total_votes": 1
+	}
+
+    Success Response:
+        Code: 200 - StatusAccepted
+
+    Sample Call:
+        fetch('https://staging.halp.derekwang.net/posts/update?id=<postbsonid>', {
+            method: 'PATCH',
+            headers: {
+                'Accept': 'application/json',
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+                "title": "potatopass",
+       	        "image_url": "http://google.com",
+	        "caption": "",
+	        "total_votes": 1
             })
         })
