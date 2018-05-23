@@ -50,18 +50,11 @@ Tests server to see if gateway is up and running.
         Code: 200
         Content: Welcome to the gateway! There is no resource here right now!
 
-    Error Response:
-
-        None.
-
     Sample Call:
 
         `fetch('https://staging.halp.derekwang.net/')
           .then( results => { return results.json(); })`
 
-    Notes:
-
-        None.
 
 ## New User  
 
@@ -95,10 +88,6 @@ Creates a new user within the HALP application.
 
         Code: 201 - StatusCreated
 
-    Error Response:
-
-        None.
-
     Sample Call:
 
         `fetch('https://mywebsite.com/endpoint/', {
@@ -117,7 +106,3 @@ Creates a new user within the HALP application.
 			    "occupation": "vegetable",
             })
         })`
-
-    Notes:
-
-        None.
