@@ -1,4 +1,4 @@
-`hihihi`## Overview details:
+## Overview details:
 - Base URL for API: staging.halp.derekwang.net
 
 ### Status Codes:
@@ -52,8 +52,8 @@ Tests server to see if gateway is up and running.
 
     Sample Call:
 
-        `fetch('https://staging.halp.derekwang.net/')
-          .then( results => { return results.json(); })`
+        fetch('https://staging.halp.derekwang.net/')
+          .then( results => { return results.json(); })
 
 
 ## New User  
@@ -82,7 +82,7 @@ Creates a new user within the HALP application.
 			"firstName":"firstPotato",
 			"lastName": "lastPotato",
 			"occupation": "vegetable"
-		}
+	}
 
     Success Response:
 
@@ -90,7 +90,7 @@ Creates a new user within the HALP application.
 
     Sample Call:
 
-        `fetch('https://mywebsite.com/endpoint/', {
+        fetch('https://mywebsite.com/endpoint/', {
             method: 'POST',
             headers: {
                 'Accept': 'application/json',
@@ -105,4 +105,4 @@ Creates a new user within the HALP application.
 			    "lastName": "lastPotato",
 			    "occupation": "vegetable",
             })
-        })`
+        })
