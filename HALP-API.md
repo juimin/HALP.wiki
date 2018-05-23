@@ -504,3 +504,42 @@ Update subscriber count for a given board
                 {"temp": true}
             })
         })
+
+
+## Create Board 
+
+Create a new board within the HALP application
+
+    URL: 
+        /boards/createboard
+    Method:
+        PATCH 
+
+    URL Params:
+        None.
+
+    Data Params
+        {
+	    "title": "Test Proper Board",
+	    "description": "This is a test board. Do what you will!",
+            "image": "<some image url>"
+        }
+
+    Success Response:
+        Code: 201 - StatusCreated
+
+    Sample Call:
+        fetch('https://staging.halp.derekwang.net/boards/createboard', {
+            method: 'PATCH',
+            headers: {
+                'Accept': 'application/json',
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+                {
+	            "title": "Test Proper Board",
+	            "description": "This is a test board. Do what you will!",
+                    "image": "<some image url>"
+                }
+            })
+        })
