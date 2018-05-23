@@ -69,13 +69,13 @@ Creates a new user within the HALP application.
 
     Data Params
         {
-			"email":"goodpotato@potato.com",
-			"password": "potatopass",
-			"passwordConf": "potatopass",
-			"userName": "potat",
-			"firstName":"firstPotato",
-			"lastName": "lastPotato",
-			"occupation": "vegetable"
+		"email":"goodpotato@potato.com",
+		"password": "potatopass",
+		"passwordConf": "potatopass",
+		"userName": "potat",
+		"firstName":"firstPotato",
+		"lastName": "lastPotato",
+		"occupation": "vegetable"
         }
 
     Success Response:
@@ -90,12 +90,12 @@ Creates a new user within the HALP application.
             },
             body: JSON.stringify({
                 "email":"goodpotato@potato.com",
-			    "password": "potatopass",
-			    "passwordConf": "potatopass",
-			    "userName": "potat",
-			    "firstName":"firstPotato",
-			    "lastName": "lastPotato",
-			    "occupation": "vegetable"
+		"password": "potatopass",
+	        "passwordConf": "potatopass",
+		"userName": "potat",
+		"firstName":"firstPotato",
+		"lastName": "lastPotato",
+		"occupation": "vegetable"
             })
         })
 
@@ -132,9 +132,9 @@ Creates a new user within the HALP application.
             },
             body: JSON.stringify({
                 "firstName": "newFirstName",
-				"lastName": "newLastName",
-				"occupation": "spud",
-				"email": "test@potato.com"
+		"lastName": "newLastName",
+		"occupation": "spud",
+		"email": "test@potato.com"
             })
         })
 
@@ -169,7 +169,7 @@ Generate session from existing user credentials
             },
             body: JSON.stringify({
                 "email": "session@potato.com",
-				"password": "potatopass"
+		"password": "potatopass"
             })
         })
 
@@ -198,6 +198,123 @@ End session for a specific user
             headers: {
                 'Accept': 'application/json',
                 'Content-Type': 'application/json',
-            },
+            }
         })
 
+## Update Favorites   
+
+Favorite something
+
+    URL: 
+        /favorites/update
+
+    Method:
+        PATCH
+
+    URL Params:
+        None.
+
+    Data Params
+        {
+            "adding": true,
+            "updateID": "507f1f77bcf86cd799439011"
+	}
+
+    Success Response:
+        Code: 200 - StatusAccepted
+
+    Sample Call:
+        fetch('https://staging.halp.derekwang.net/sessions/me', {
+            method: 'PATCH',
+            headers: {
+                'Accept': 'application/json',
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+                "adding": true,
+                "updateID": "507f1f77bcf86cd799439011"
+            })
+        })
+   
+    Notes:
+       Not 100% about the URL since there is no favorites/update in main.go
+
+## Update Bookmarks   
+
+Bookmark something 
+
+    URL: 
+        /bookmark/update
+
+    Method:
+        PATCH
+
+    URL Params:
+        None.
+
+    Data Params
+        {
+            "adding": true,
+            "updateID": "507f1f77bcf86cd799439011"
+	}
+
+    Success Response:
+        Code: 200 - StatusAccepted
+
+    Sample Call:
+        fetch('https://staging.halp.derekwang.net/sessions/me', {
+            method: 'PATCH',
+            headers: {
+                'Accept': 'application/json',
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+                "adding": true,
+                "updateID": "507f1f77bcf86cd799439011"
+            })
+        })
+
+    Notes:
+       Not 100% about the URL since there is no favorites/update in main.go
+
+
+## New Post   
+
+Create a New Post 
+
+    URL: 
+        /bookmark/update
+
+    Method:
+        POST 
+
+    URL Params:
+        None.
+
+    Data Params
+        {
+            "title": "potatopass",
+	    "image_url": "http://google.com",
+	    "caption": "potat",
+	    "author_id": "507f1f77bcf86cd799439011",
+	    "board_id": "<bson ID for a board>"
+	}
+
+    Success Response:
+        Code: 200 - StatusAccepted
+
+    Sample Call:
+        fetch('https://staging.halp.derekwang.net/sessions/me', {
+            method: 'POST',
+            headers: {
+                'Accept': 'application/json',
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+                "title": "potatopass",
+	        "image_url": "http://google.com",
+	        "caption": "potat",
+	        "author_id": "507f1f77bcf86cd799439011",
+	        "board_id": "<bson ID for a board>"
+            })
+        })
