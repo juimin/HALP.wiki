@@ -52,8 +52,13 @@ Tests server to see if gateway is up and running.
 
     Sample Call:
 
-        fetch('https://staging.halp.derekwang.net/')
-          .then( results => { return results.json(); })
+        fetch('https://staging.halp.derekwang.net', {
+            method: 'GET',
+            headers: {
+                'Accept': 'application/json',
+                'Content-Type': 'application/json',
+            },
+        })
 
 
 ## New User  
@@ -217,6 +222,11 @@ End session for a specific user
 
     Sample Call:
 
-        fetch('https://staging.halp.derekwang.net/sessions/mine')
-          .then( results => { return results.json(); })
+        fetch('https://staging.halp.derekwang.net/sessions/me', {
+            method: 'DELETE',
+            headers: {
+                'Accept': 'application/json',
+                'Content-Type': 'application/json',
+            },
+        })
 
