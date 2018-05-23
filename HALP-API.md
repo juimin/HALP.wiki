@@ -138,7 +138,7 @@ Creates a new user within the HALP application.
             })
         })
 
-## Generate session  
+## Generate Session  
 
 Generate session from existing user credentials
 
@@ -173,7 +173,7 @@ Generate session from existing user credentials
             })
         })
 
-## End user session  
+## End User Session  
 
 End session for a specific user
 
@@ -414,7 +414,7 @@ Get all boards that exist in the application
             }
         })
 
-## Get single board   
+## Get Single Board   
 
 Get a single board based on a given id
 
@@ -442,7 +442,7 @@ Get a single board based on a given id
             }
         })
 
-## Update post count 
+## Update Post Count 
 
 Update post count for a given board
 
@@ -462,7 +462,39 @@ Update post count for a given board
         Code: 202 - StatusAccepted
 
     Sample Call:
-        fetch('https://staging.halp.derekwang.net/posts/get?id=<postbsonid>', {
+        fetch('https://staging.halp.derekwang.net/boards/subscriber?id=<postbsonid>', {
+            method: 'PATCH',
+            headers: {
+                'Accept': 'application/json',
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+                {"temp": true}
+            })
+        })
+
+
+## Update Subscriber Count 
+
+Update subscriber count for a given board
+
+    URL: 
+        /boards/updatesubscriber?id=<boardbsonid>
+
+    Method:
+        PATCH 
+
+    URL Params:
+        id=[boardbsonid]
+
+    Data Params
+        {"temp": true}
+
+    Success Response:
+        Code: 200 - StatusOK
+
+    Sample Call:
+        fetch('https://staging.halp.derekwang.net/boards/subscriber?id=<postbsonid>', {
             method: 'PATCH',
             headers: {
                 'Accept': 'application/json',
