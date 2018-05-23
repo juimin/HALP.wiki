@@ -56,43 +56,44 @@ Tests server to see if gateway is up and running.
 
     Sample Call:
 
-        `$.getJSON('https://staging.halp.derekwang.net/')
-          .then(({ }) => this.setState({ }));`
+        `fetch('https://staging.halp.derekwang.net/')
+          .then( results => { return results.json(); })`
 
     Notes:
 
         None.
 
-## Test Server Root  
+## New User  
 
-Tests server to see if gateway is up and running.
-
-
+Creates a new user within the HALP application.
 
     URL: 
 
-        /
+        /users
 
     Method:
 
-    GET | POST | DELETE | PUT | etc.
+        POST
 
-    Required:
-
-        None.
-
-    Optional:
+    URL Params:
 
         None.
 
     Data Params
 
-        None.
+        {
+			"email":"goodpotato@potato.com",
+			"password": "potatopass",
+			"passwordConf": "potatopass",
+			"userName": "potat",
+			"firstName":"firstPotato",
+			"lastName": "lastPotato",
+			"occupation": "vegetable"
+		}
 
     Success Response:
 
-        Code: 200
-        Content: Welcome to the gateway! There is no resource here right now!
+        Code: 201 - StatusCreated
 
     Error Response:
 
@@ -100,8 +101,22 @@ Tests server to see if gateway is up and running.
 
     Sample Call:
 
-        `$.getJSON('https://staging.halp.derekwang.net/')
-          .then(({ }) => this.setState({ }));`
+        `fetch('https://mywebsite.com/endpoint/', {
+            method: 'POST',
+            headers: {
+                'Accept': 'application/json',
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+                "email":"goodpotato@potato.com",
+			    "password": "potatopass",
+			    "passwordConf": "potatopass",
+			    "userName": "potat",
+			    "firstName":"firstPotato",
+			    "lastName": "lastPotato",
+			    "occupation": "vegetable",
+            })
+        })`
 
     Notes:
 
