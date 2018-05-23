@@ -87,7 +87,7 @@ Creates a new user within the HALP application.
 			"firstName":"firstPotato",
 			"lastName": "lastPotato",
 			"occupation": "vegetable"
-	}
+        }
 
     Success Response:
 
@@ -112,7 +112,7 @@ Creates a new user within the HALP application.
             })
         })
 
-## Current User Info or Change Info for Existing User   
+## Current User Info / Change User Info  
 
 Creates a new user within the HALP application.
 
@@ -157,7 +157,7 @@ Creates a new user within the HALP application.
             })
         })
 
-## Generate session from existing user credentials  
+## Generate session  
 
 Generate session from existing user credentials
 
