@@ -41,8 +41,10 @@ We should be able to use the same package.json for installing packages, and this
 ```react-native link``` should automatically link each package
 
 ```react-native-image-picker``` requires some additional config: open ```HalpTest/android/app/src/main/AndroidManifest.xml``` and add these two lines:
-```<uses-permission android:name="android.permission.CAMERA" />
-<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>```
+```
+<uses-permission android:name="android.permission.CAMERA" />
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+```
 
 ## Start the Development Script
 ```
