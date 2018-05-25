@@ -161,7 +161,7 @@ Generate session from existing user credentials
         /sessions
 
     Method:
-        POST
+        POST | DELETE
 
     URL Params:
         None.
@@ -173,7 +173,10 @@ Generate session from existing user credentials
         }
 
     Success Response:
-        Code: 200 - StatusAccepted
+        POST:
+            Code: 202 - StatusAccepted
+        DELETE:
+            Code: 200 - StatusOK
 
     Sample Call:
         fetch('https://mywebsite.com/endpoint/sessions', {
