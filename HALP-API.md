@@ -161,7 +161,7 @@ Generate session from existing user credentials
         /sessions
 
     Method:
-        POST | DELETE
+        POST
 
     URL Params:
         None.
@@ -173,10 +173,7 @@ Generate session from existing user credentials
         }
 
     Success Response:
-        POST:
-            Code: 202 - StatusAccepted
-        DELETE:
-            Code: 200 - StatusOK
+        Code: 202 - StatusAccepted
 
     Sample Call:
         fetch('https://mywebsite.com/endpoint/sessions', {
@@ -208,7 +205,7 @@ End session for a specific user
         None.
 
     Success Response:
-        Code: 200 - StatusAccepted
+        Code: 200 - StatusOK
 
     Sample Call:
         fetch('https://staging.halp.derekwang.net/sessions/mine', {
@@ -239,7 +236,7 @@ Favorite something
 	}
 
     Success Response:
-        Code: 200 - StatusAccepted
+        Code: 200 - StatusOK
 
     Sample Call:
         fetch('https://staging.halp.derekwang.net/favorites', {
@@ -277,7 +274,7 @@ Bookmark something
 	}
 
     Success Response:
-        Code: 200 - StatusAccepted
+        Code: 200 - StatusOK
 
     Sample Call:
         fetch('https://staging.halp.derekwang.net/booksmarks', {
@@ -319,7 +316,7 @@ Create a New Post
 	}
 
     Success Response:
-        Code: 200 - StatusAccepted
+        Code: 201 - StatusCreated
 
     Sample Call:
         fetch('https://staging.halp.derekwang.net/posts/new', {
@@ -362,7 +359,7 @@ Update an existing post
 	}
 
     Success Response:
-        Code: 200 - StatusAccepted
+        Code: 202 - StatusAccepted
 
     Sample Call:
         fetch('https://staging.halp.derekwang.net/posts/update?id=<postbsonid>', {
@@ -396,7 +393,7 @@ Get posts based on given post id
         None.
 
     Success Response:
-        Code: 200 - StatusAccepted
+        Code: 202 - StatusAccepted
 
     Sample Call:
         fetch('https://staging.halp.derekwang.net/posts/get?id=<postbsonid>', {
@@ -424,7 +421,7 @@ Get all boards that exist in the application
         None.
 
     Success Response:
-        Code: 200 - StatusAccepted
+        Code: 200 - StatusOK
 
     Sample Call:
         fetch('https://staging.halp.derekwang.net/boards', {
@@ -480,7 +477,7 @@ Update post count for a given board
         {"temp": true}
 
     Success Response:
-        Code: 202 - StatusAccepted
+        Code: 200 - StatusOK
 
     Sample Call:
         fetch('https://staging.halp.derekwang.net/boards/subscriber?id=<postbsonid>', {
