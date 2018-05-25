@@ -531,7 +531,7 @@ Create a new board within the HALP application
     URL: 
         /boards/createboard
     Method:
-        PATCH 
+        POST 
 
     URL Params:
         None.
