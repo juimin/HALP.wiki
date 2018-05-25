@@ -37,7 +37,9 @@ Open HalpTest folder in Android Studio and let it index.
 ## Installing Packages
 We should be able to use the same package.json for installing packages, and this should be in the repository.
 
-##Linking Packages
+Just run ```npm install```.
+
+## Linking Packages
 ```react-native link``` should automatically link each package
 
 ```react-native-image-picker``` requires some additional permissions config: open ```HalpTest/android/app/src/main/AndroidManifest.xml``` and add these two lines:
