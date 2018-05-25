@@ -40,11 +40,14 @@ We should be able to use the same package.json for installing packages, and this
 ##Linking Packages
 ```react-native link``` should automatically link each package
 
-```react-native-image-picker``` requires some additional config: open ```HalpTest/android/app/src/main/AndroidManifest.xml``` and add these two lines:
+```react-native-image-picker``` requires some additional permissions config: open ```HalpTest/android/app/src/main/AndroidManifest.xml``` and add these two lines:
 ```
 <uses-permission android:name="android.permission.CAMERA" />
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
 ```
+
+## Fixing Broken Things
+Open ```HalpTest/android/app/build.gradle```. Inside ```dependencies{}```, replace ```compile "com.facebook.react:react-native:+"``` with ```compile ("com.facebook.react:react-native:0.54.4") { force = true }```
 
 ## Start the Development Script
 ```
