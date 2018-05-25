@@ -449,7 +449,7 @@ Get a single board based on a given id
         None.
 
     Success Response:
-        Code: 200 - StatusAccepted
+        Code: 200 - StatusOK
 
     Sample Call:
         fetch('https://staging.halp.derekwang.net/boards/single?id=<boardbsonid>', {
