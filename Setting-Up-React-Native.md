@@ -3,7 +3,7 @@ Courtesy of Alex Gilbert
 
 ## Initial Configuration
 
-### Dependancies
+### Dependencies
 - Node JS (just get the most recent one)
 - Java 8 JDK/SDK
 - Android Studio
@@ -37,38 +37,6 @@ Open HalpTest folder in Android Studio and let it index.
 ## Installing Packages
 We should be able to use the same package.json for installing packages, and this should be in the repository.
 
-If you have to re-add packages (I can't see how this would ever occur), use these packages initially
-```
-npm i @terrylinla/react-native-sketch-canvas --save
-react-native link @terrylinla/react-native-sketch-canvas
-npm i react-native-vector-icons --save
-```
-
-## Removing the fixtures packages json
-Icons are broken unless we do this apparently
-You can do this manually
-```
-rm ./node_modules/react-native/local-cli/core/__fixtures__/files/package.json -f
-```
-or add it to package.json
-```
-"postinstall": "rm ./node_modules/react-native/local-cli/core/__fixtures__/files/package.json -f"
-```
-
-## Linking Icons
-```
-react-native link react-native-vector-icons
-```
-**IF THAT DOESNT WORK** then edit ```android/app/build.gradle```
-add this line to the end of file: 
-```
-apply from: "../../node_modules/react-native-vector-icons/fonts.gradle"
-```
-
-## Redux and React Navigation
-```
-npm install --save react-navigation
-npm install --save react-redux
 ```
 ## Start the Development Script
 ```
